@@ -1,0 +1,10 @@
+[Indexator]
+directories=E:/Study/Project/TestData
+extensions=txt,md,ini,csv
+
+[Database]
+host=localhost
+port=5432
+database=search_engine
+username=postgres
+password=CHANGE_ME
